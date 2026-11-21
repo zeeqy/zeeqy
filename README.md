@@ -6,7 +6,7 @@ I like turning messy financial data into tools people actually use.
 - 🎓 Bachelor of Computer Science (Hons.) Netcentric Computing, UiTM Shah Alam
 - ☁️ **AWS Certified Cloud Practitioner** (967/1000) · AWS re/Start graduate
 - 🎮 Freelance Roblox game developer with D'Blox Malaysia (educational games for Jabatan Alam Sekitar, IGEM 2025 & 2026)
-- 🔭 Looking for **internship and graduate roles in fintech, data analytics and cloud**
+- 🔭 Interest roles in fintech, data analytics, ai and cloud
 
 ## Featured projects
 
