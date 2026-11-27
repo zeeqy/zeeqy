@@ -1,12 +1,12 @@
 # Hi, I'm Haziq Danish 👋
 
-Final-year **Computer Science (Netcentric Computing)** student at **UiTM Shah Alam**, aiming for **data analyst and AI/ML roles in fintech**.
+Final-year **Computer Science (Netcentric Computing)** student at **UiTM Shah Alam**, interested in **data analytics, AI and machine learning in fintech**.
 I build with Malaysian financial data: bank statements, e-wallet payments, BNM exchange rates and DOSM household data, and I like answering questions with evidence, not guesses.
 
 - 🎓 Bachelor of Computer Science (Hons.) Netcentric Computing, UiTM Shah Alam
 - ☁️ **AWS Certified Cloud Practitioner** (967/1000) · AWS re/Start graduate
 - 🎮 Freelance Roblox game developer with D'Blox Malaysia (IGEM 2025 & 2026)
-- 🔭 Looking for data analyst and AI/ML internships and graduate roles, especially in fintech and banking
+- 🔭 Currently into: data analytics, AI/ML and fintech, especially banking and e-wallet data
 
 ## ⭐ Flagship: FinSight AI (final-year project)
 
