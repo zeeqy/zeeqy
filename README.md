@@ -65,4 +65,4 @@ I build with Malaysian financial data: bank statements, e-wallet payments, BNM e
 ## Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ziqd-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ziqd/)
-[![Email](https://img.shields.io/badge/Email-zeeq1007%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:zeeq1007@gmail.com)
+[![Email](https://img.shields.io/badge/Email-haziqdanishamir%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:haziqdanishamir@gmail.com)
