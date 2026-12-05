@@ -5,7 +5,7 @@ I build with Malaysian financial data: bank statements, e-wallet payments, BNM e
 
 - 🌐 Portfolio: [**haziqdanishportfolio.vercel.app**](https://haziqdanishportfolio.vercel.app)
 - 🎓 Bachelor of Computer Science (Hons.) Netcentric Computing, UiTM Shah Alam
-- ☁️ **AWS Certified Cloud Practitioner** (967/1000) · AWS re/Start graduate
+- ☁️ **AWS Certified Cloud Practitioner** (967/1000) · AWS re/Start graduate, both sponsored by Yayasan Peneraju
 - 🎮 Freelance Roblox game developer with D'Blox Malaysia (IGEM 2025 & 2026)
 - 🔭 Currently into: data analytics, AI/ML and fintech, especially banking and e-wallet data
 
@@ -21,7 +21,7 @@ I build with Malaysian financial data: bank statements, e-wallet payments, BNM e
 |---|---|---|
 | [**SQL Case Studies**](https://github.com/zeeqy/sql-case-studies) | 4 classic SQL cases plus a Malaysian e-wallet case with 18 business questions: campaign impact, a fraud-lite rule, an indexing benchmark. Every query tested in CI · [live dashboard](https://dompetku-sql-case-studies.streamlit.app) | PostgreSQL · Python · Streamlit |
 | [**Malaysian Household Spending**](https://github.com/zeeqy/my-household-spending) | Who got richer, what's squeezing the B40, and where a fintech should look first, from official DOSM data · [live dashboard](https://my-household-spending.streamlit.app) | Python · pandas · Power BI · Streamlit |
-| [**MYR FX Forecast**](https://github.com/zeeqy/myr-fx-forecast) | 20 years of BNM exchange rates: what moves the ringgit, and an honest 30-day forecast backtest against a random walk · [live dashboard](https://myr-fx-forecast.streamlit.app) | Python · statsmodels · Streamlit |
+| [**MYR FX Forecast**](https://github.com/zeeqy/myr-fx-forecast) | 20 years of BNM exchange rates, refreshed daily by GitHub Actions: what moves the ringgit, and an honest 30-day forecast backtest against a random walk · [live dashboard](https://myr-fx-forecast.streamlit.app) | Python · statsmodels · Streamlit |
 
 ## 🤖 AI & machine learning
 
@@ -58,8 +58,8 @@ I build with Malaysian financial data: bank statements, e-wallet payments, BNM e
 
 ## Certifications
 
-- AWS Certified Cloud Practitioner (Amazon Web Services, 2026)
-- AWS re/Start Graduate (2026)
+- AWS Certified Cloud Practitioner (Amazon Web Services, 2026), sponsored by Yayasan Peneraju
+- AWS re/Start Graduate (2026), sponsored by Yayasan Peneraju
 - Introduction to Python (MCMC & BlackBerry Cybersecurity Center of Excellence, 2026)
 - Introduction to IoT and Digital Transformation (Cisco Networking Academy, 2025)
 
