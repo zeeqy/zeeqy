@@ -3,6 +3,7 @@
 Final-year **Computer Science (Netcentric Computing)** student at **UiTM Shah Alam**, interested in **data analytics, AI and machine learning in fintech**.
 I build with Malaysian financial data: bank statements, e-wallet payments, BNM exchange rates and DOSM household data, and I like answering questions with evidence, not guesses.
 
+- 🌐 Portfolio: [**haziqdanishportfolio.vercel.app**](https://haziqdanishportfolio.vercel.app)
 - 🎓 Bachelor of Computer Science (Hons.) Netcentric Computing, UiTM Shah Alam
 - ☁️ **AWS Certified Cloud Practitioner** (967/1000) · AWS re/Start graduate
 - 🎮 Freelance Roblox game developer with D'Blox Malaysia (IGEM 2025 & 2026)
